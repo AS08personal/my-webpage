@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Anniversary 💖</title>
+  <style>
+    body {margin:0;font-family:'Segoe UI',sans-serif;background:#fffafc;overflow-x:hidden;}
+    .header{text-align:center;padding:2rem 1rem;background:linear-gradient(90deg,#ffd6ec,#fffcdc);font-size:2.4rem;color:#7b3b6c;}
+    .message{margin:2rem auto;max-width:700px;background:#fde9f1;border-radius:16px;padding:1.8rem 1.2rem;font-size:1.35rem;text-align:center;color:#7f486d;box-shadow:0 2px 12px #f2bfd790;}
+    .scroller-container{max-width:90%;margin:1.5rem auto 2rem auto;overflow-x:auto;white-space:nowrap;}
+    .scroller-img{display:inline-block;height:120px;width:170px;margin-right:14px;object-fit:cover;border-radius:14px;box-shadow:0 3px 8px #ad9ba6a0;transition:transform .25s,box-shadow .25s;}
+    .scroller-img:hover{transform:scale(1.12)rotate(-3deg);box-shadow:0 6px 18px #c487edb0;cursor:pointer;}
+    .slideshow-container{max-width:750px;margin:1.5rem auto;position:relative;}
+    .mySlides{
+      display:none;
+      text-align:center;
+      border-radius:14px;
+      position:relative;
+      max-width: 100%;
+      height: auto;
+    }
+    .mySlides img{
+      width:100%;
+      height:auto; /* Flexible height */
+      object-fit: contain;
+      border-radius:14px;
+    }
+    .text{color:#fff;font-size:1.2rem;background:rgba(188,24,102,.5);padding:.5rem;position:absolute;left:0;right:0;bottom:10px;text-align:center;border-radius:0 0 12px 12px;}
+    .prev,.next{cursor:pointer;position:absolute;top:50%;padding:16px;color:#fff;font-weight:bold;font-size:1.4rem;border-radius:30px;user-select:none;background-color:rgba(0,0,0,0.2);}
+    .next{right:0;}.prev{left:0;}
+    .prev:hover,.next:hover{background-color:rgba(196,77,121,0.6);}
+    .dot-container{text-align:center;margin-top:12px;}
+    .dot{cursor:pointer;height:15px;width:15px;margin:0 3px;background-color:#ba6ea0;border-radius:50%;display:inline-block;transition:background-color .3s;}
+    .active,.dot:hover{background-color:#eeceda;}
+    audio{display:block;margin:2rem auto;width:90%;max-width:600px;}
+    .btn-trick{background-color:#f580b8;border:none;border-radius:30px;color:#fff;padding:.75rem 2rem;font-size:1.1rem;margin:12px 7px;cursor:pointer;box-shadow:0 2px 10px #f0b6c670;transition:background .25s,transform .25s;}
+    .btn-trick:hover{background-color:#fffcdc;color:#e0358b;transform:translateY(-4px)scale(1.08)rotate(-3deg);box-shadow:0 5px 16px #eeceda70;}
+    .btn-trick:active{background-color:#ffd6eb;color:#804d72;transform:scale(0.95)rotate(2deg);}
+    #trick-result{text-align:center;font-size:1.4rem;color:#b257a4;height:3rem;}
+    .emoji{position:fixed;font-size:2rem;pointer-events:none;animation:floating 2s ease-out forwards;}
+    @keyframes floating{to{transform:translateY(-200px);opacity:0;}}
+    .firework{position:fixed;width:6px;height:6px;background-color:hsl(var(--hue),100%,60%);border-radius:50%;animation:explode 1.3s ease-out forwards;}
+    @keyframes explode{to{transform:translate(var(--x),var(--y));opacity:0;}}
+    @media(max-width:700px){.header{font-size:1.6rem;}.message{font-size:1rem;padding:1rem;}.mySlides img{height:auto;}}
+  </style>
+</head>
+<body>
+  <div class="header">Happy Anniversary 💞</div>
+  <div class="message">
+    <strong>Forever Starts Every Morning With You ❤️</strong><br><br>
+    🌸 One Year of Togetherness, Gratitude & Growth 🌸<br>
+
+As we celebrate this one-year anniversary, my heart is overflowing with gratitude. 💖<br>
+This journey has been filled with moments of learning, laughter, and countless blessings.<br> Every day has been a reminder of how far we’ve come — through dedication, love, and faith in what we share.<br>
+
+I feel truly blessed to have walked this path surrounded by support, kindness, and genuine connections. <br>✨ Here’s to the beautiful memories we’ve made, the lessons we’ve learned, and the dreams we continue to chase together.<br>
+
+May the coming years be even brighter, more meaningful, and filled with endless joy.<br>
+With all my heart — thank you for making this journey so special. ❤️<br>
+  </div>
+
+  <div class="scroller-container">
+    <img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250316_211823.jpg" class="scroller-img" alt="">
+    <img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250408_152514_084.jpg" class="scroller-img" alt="">
+    <img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250510_163711_125.jpg" class="scroller-img" alt="">
+    <img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250606_091928_789.jpg" class="scroller-img" alt="">
+    <img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250606_092133.jpg" class="scroller-img" alt="">
+    <img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250408_152516_507.jpg" class="scroller-img" alt="">
+    <img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250510_163716_288.jpg" class="scroller-img" alt="">
+  </div>
+
+  <audio id="music" controls autoplay loop>
+    <source src="C:\Users\pc\Downloads\Edited.mp3" type="audio/mp3">
+    Your browser does not support the audio tag.
+  </audio>
+
+  <div class="slideshow-container">
+    <div class="mySlides"><img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250506_215612_723.jpg"><div class="text">Our first adventure</div></div>
+    <div class="mySlides"><img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250728_164206_656.jpg"><div class="text">Unforgettable memories</div></div>
+    <div class="mySlides"><img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250506_215606_841.jpg"><div class="text">Together forever</div></div>
+    <div class="mySlides"><img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250407_195305.jpg">Caught teasing you again!</div></div>
+    <div class="mySlides"><img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250728_164206_656.jpg"><div class="text">Our favorite trip</div></div>
+    <div class="mySlides"><img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250314_192224.jpg"><div class="text">Wherever we are is home</div></div>
+    <div class="mySlides"><img src="C:\Users\pc\OneDrive\Pictures\Screenshots\IMG_20250506_210416.jpg"><div class="text">Our story continues…</div></div>
+    <a class="prev" onclick="plusSlides(-1)">❮</a><a class="next" onclick="plusSlides(1)">❯</a>
+  </div>
+  <div class="dot-container">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+    <span class="dot" onclick="currentSlide(5)"></span>
+    <span class="dot" onclick="currentSlide(6)"></span>
+    <span class="dot" onclick="currentSlide(7)"></span>
+  </div>
+
+  <div style="text-align:center;margin:2rem;">
+    <button class="btn-trick" onclick="tease('laugh')">Tickle Laugh 😂</button>
+    <button class="btn-trick" onclick="tease('tease')">Teasing Mode 😏</button>
+    <button class="btn-trick" onclick="tease('kiss')">Smooch Alert 😘</button>
+    <button class="btn-trick" onclick="tease('surprise')">Surprise 🎆</button>
+  </div>
+  <div id="trick-result"></div>
+
+  <script>
+    // Slideshow
+    let slideIndex=1;showSlides(slideIndex);
+    function plusSlides(n){showSlides(slideIndex+=n);}
+    function currentSlide(n){showSlides(slideIndex=n);}
+    function showSlides(n){
+      let i,slides=document.getElementsByClassName("mySlides"),
+      dots=document.getElementsByClassName("dot");
+      if(n>slides.length){slideIndex=1;}
+      if(n<1){slideIndex=slides.length;}
+      for(i=0;i<slides.length;i++){slides[i].style.display="none";}
+      for(i=0;i<dots.length;i++){dots[i].className=dots[i].className.replace(" active","");}
+      slides[slideIndex-1].style.display="block";
+      dots[slideIndex-1].className+=" active";
+    }
+    setInterval(()=>plusSlides(1),7000);
+
+    // Teasing buttons
+    function tease(type){
+      const msg=document.getElementById("trick-result");
+      if(type==='laugh'){
+        msg.textContent="Are you already giggling? 😜 Don't forget to click a selfie 🤳 and send it to me!";
+        floatingEmojis('😄',6);
+      }else if(type==='tease'){
+        msg.textContent="Guess who’s teasing again? 😉 Give me a kiss now! 💋💋";
+        floatingEmojis('❤️',8);
+      }else if(type==='kiss'){
+        msg.textContent="Smooch alert! 💋💋💋 So many kisses for you!";
+        floatingEmojis('💋',25);
+      }else if(type==='surprise'){
+        msg.textContent="Surprise! 🎆 You're my forever sparkle 💖✨";
+        fireworks(10);floatingEmojis('🎇',8);
+      }
+      setTimeout(()=>msg.textContent="",5000);
+    }
+
+    // Floating emoji animation
+    function floatingEmojis(symbol,count){
+      for(let i=0;i<count;i++){
+        const e=document.createElement('div');
+        e.textContent=symbol;
+        e.className='emoji';
+        e.style.left=Math.random()*100+'vw';
+        e.style.top='70vh';
+        e.style.fontSize=1.5+Math.random()*2+'rem';
+        document.body.appendChild(e);
+        setTimeout(()=>e.remove(),2000);
+      }
+    }
+
+    // Fireworks
+    function fireworks(bursts){
+      for(let i=0;i<bursts*15;i++){
+        const f=document.createElement('div');
+        f.className='firework';
+        f.style.setProperty('--hue',Math.random()*360);
+        f.style.left=(window.innerWidth/2)+'px';
+        f.style.top=(window.innerHeight/2)+'px';
+        f.style.setProperty('--x',`${(Math.random()-0.5)*600}px`);
+        f.style.setProperty('--y',`${(Math.random()-0.5)*600}px`);
+        document.body.appendChild(f);
+        setTimeout(()=>f.remove(),1300);
+      }
+    }
+  </script>
+</body>
+</html>
